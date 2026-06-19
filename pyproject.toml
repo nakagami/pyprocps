@@ -3,7 +3,7 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pyprocps"
+name = "procps"
 version = "0.1.0"
 description = "Python port of procps commands"
 readme = "README.md"

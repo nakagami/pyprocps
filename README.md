@@ -5,7 +5,7 @@ A Python port of [procps](https://gitlab.com/procps-ng/procps) commands.
 ## Installation
 
 ```
-pip install pyprocps
+pip install procps
 ```
 
 ## Commands
