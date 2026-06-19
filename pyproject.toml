@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyprocps"
+version = "0.1.0"
+description = "Python port of procps commands"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+free = "pyprocps.free:main"
+hugetop = "pyprocps.hugetop:main"
+kill = "pyprocps.kill:main"
+pgrep = "pyprocps.pgrep:main"
+pidof = "pyprocps.pidof:main"
+pkill = "pyprocps.pgrep:main"
+pmap = "pyprocps.pmap:main"
+ps = "pyprocps.ps:main"
+pwdx = "pyprocps.pwdx:main"
+slabtop = "pyprocps.slabtop:main"
+sysctl = "pyprocps.sysctl:main"
+tload = "pyprocps.tload:main"
+top = "pyprocps.top:main"
+uptime = "pyprocps.uptime:main"
+vmstat = "pyprocps.vmstat:main"
+w = "pyprocps.w:main"
+watch = "pyprocps.watch:main"
